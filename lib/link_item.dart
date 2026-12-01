@@ -48,8 +48,9 @@ List<LinkItem> parseLinkItems(String csv) {
     final title = cell(row, titleIdx);
     final hostText = cell(row, hostIdx);
     final portText = cell(row, portIdx);
-    if (title.isEmpty && hostText.isEmpty && portText.isEmpty)
+    if (title.isEmpty && hostText.isEmpty && portText.isEmpty) {
       continue; // skip empty rows
+    }
     items.add(
       LinkItem(
         title: title,
