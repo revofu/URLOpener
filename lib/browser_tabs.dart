@@ -18,7 +18,7 @@ class BrowserTabs {
   /// Extra platform-specific launch arguments.
   /// Linux: disable GPU acceleration + force X11 (Xwayland) to avoid windows not showing or rendering broken on some setups
   static List<String> get extraArgs => Platform.isLinux
-      ? const ['--disable-gpu', '--ozone-platform=x11']
+      ? const ['--ozone-platform=x11']
       : const [];
 
   final String _executable;
